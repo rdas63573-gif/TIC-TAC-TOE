@@ -55,7 +55,7 @@ Tic-Tac-Toe/
 1. Clone this repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/rdas63573-gif/tic-tac-toe-game.git
 ```
 
 2. Open the project folder:
